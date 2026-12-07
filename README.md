@@ -13,7 +13,7 @@ Author: Laura Murillo Guijarro (u252070).
 | Arguments | 42 in 63 days (0.67/day); 33 days with at least one; 59 minutes in total (0.3 % of time together) |
 | Hours together vs. arguments | Spearman rho = 0.22 (95 % CI -0.02 to 0.43, permutation p = 0.09); Poisson rate ratio 1.07 per extra hour (0.97-1.17) |
 | Shape | Rises then flattens: 0.33 / 0.63 / 0.86 / 0.78 arguments per day for 0-2.5 / 3-4.5 / 5-7 / 7.5+ h; arguments *per hour together* fall from 0.18 to 0.08 |
-| Mood | No relation (all |rho| < 0.2, CIs include 0); cross-validated AUC 0.53 (moods) vs 0.62 (hours) |
+| Mood | No relation at all |rho| < 0.2, CIs include 0); cross-validated AUC 0.53 (moods) vs 0.62 (hours) |
 | Time of day | Two peaks, k-means centres at ~14:00 and ~21:00 |
 
 None of the associations is statistically significant at 5 %; see the report's *Limitations*.
