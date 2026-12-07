@@ -1,4 +1,3 @@
-
 # Sibling Conflict: More Time Together, More Fights?
 
 ## Project Overview
@@ -38,7 +37,9 @@ The data was collected manually over a period of 63 days through daily observati
 ├── report/
 │   └── Sibling_Conflict_Report...
 │
-└── README.md
+├── README.md
+│
+└── requirements.txt
 ```
 
 ## Dataset
@@ -86,14 +87,14 @@ The analysis was conducted using Python in a Jupyter Notebook and includes:
 
 ## Main Results
 
-| Metric | Value |
-|---|---:|
-| Observation period | 63 days |
-| Total arguments | 42 |
-| Total hours spent together | 346.5 |
-| Total time spent arguing | 59 minutes |
-| Days with arguments | 52.38% |
-| Percentage of time spent arguing | 0.28% |
+| Metric                           |      Value |
+| -------------------------------- | ---------: |
+| Observation period               |    63 days |
+| Total arguments                  |         42 |
+| Total hours spent together       |      346.5 |
+| Total time spent arguing         | 59 minutes |
+| Days with arguments              |     52.38% |
+| Percentage of time spent arguing |      0.28% |
 
 The analysis suggests a weak positive relationship between the amount of time spent together and the number of arguments.
 
@@ -118,7 +119,6 @@ These results suggest that spending more time together does not necessarily impl
    ```bash
    pip install pandas numpy matplotlib scipy jupyter
    ```
-
 3. Open `notebook/analysis.ipynb`.
 4. Run all notebook cells to reproduce the analysis.
 
@@ -144,6 +144,6 @@ Consequently, the results should be interpreted as an exploratory analysis rathe
 - Academic year: 2026–2027
 - Project: Pet Project
 
-## Author 
+## Author
 
 Laura Murillo Guijarro [@lauramurillo01] (https://github.com/lauramurillo01)
